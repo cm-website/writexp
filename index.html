@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WriteXP: A writing app that rewards users with XP for completing tasks using AI to help review text.">
+    <meta name="keywords" content="WriteXP, writing app, AI, XP, tasks">
+    <title>WriteXP</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            background-color: #4A90E2;
+        }
+        .navbar-brand, .nav-link {
+            color: #fff !important;
+        }
+        .carousel-caption {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+        }
+        .section-padding {
+            padding: 60px 0;
+        }
+        .app-showcase img, .download-links img {
+            width: 100%;
+            height: auto;
+        }
+        .app-showcase .col-md-3, .download-links .col-md-4 {
+            padding: 15px;
+        }
+        .feature-card {
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        .feature-card:nth-child(1) {
+            background-color: #FF6F61;
+        }
+        .feature-card:nth-child(2) {
+            background-color: #6B5B95;
+        }
+        .feature-card:nth-child(3) {
+            background-color: #88B04B;
+        }
+        .team-card {
+            background-color: #F7CAC9;
+            color: #333;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand" href="#">
+            <img src="images/write.png" width="30" height="30" alt="WriteXP Logo">
+            WriteXP
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#app-showcase">App Showcase</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#download">Download</a></li>
+                <li class="nav-item"><a class="nav-link" href="#our-team">Our Team</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Slider Section -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner" style="height: 60vh;">
+            <div class="carousel-item active">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Earn XP for Writing</h5>
+                    <p>Complete tasks and earn XP as you improve your writing skills.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>AI-Powered Reviews</h5>
+                    <p>Get AI assistance to review your text and enhance your writing.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Create Writing Tasks</h5>
+                    <p>Click the + to create and manage your writing tasks efficiently.</p>
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding" style="background-color: #EDEDED;">
+        <div class="container">
+            <h2 class="text-center">App Description</h2>
+            <p>WriteXP is a revolutionary writing app designed to enhance your writing skills by rewarding you with XP for completing various tasks. Unlike other writing apps, WriteXP uses AI not to generate text but to review and provide feedback on your writing. This ensures that you learn and improve with every task you complete. Users can easily create writing tasks by clicking the + button, allowing them to manage their writing projects efficiently. As you complete tasks, you can check them off and gain XP, motivating you to continue improving your writing skills. Whether you're a student, a professional writer, or someone who simply loves to write, WriteXP offers a unique and engaging way to enhance your writing abilities.</p>
+        </div>
+    </section>
+
+    <!-- App Showcase Section -->
+    <section id="app-showcase" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">App Showcase</h2>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="app-showcase">
+                        <img src="images/app_images/write3.png" alt="App Screenshot 1">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="app-showcase">
+                        <img src="images/app_images/write2.png" alt="App Screenshot 2">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="app-showcase">
+                        <img src="images/app_images/write1.png" alt="App Screenshot 3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding" style="background-color: #F0F0F0;">
+        <div class="container">
+            <h2 class="text-center">Key Features</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card feature-card">
+                        <div class="card-body text-center">
+                            <i class="bi bi-award" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Earn XP</h5>
+                            <p class="card-text">Gain experience points for completing writing tasks and track your progress.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card">
+                        <div class="card-body text-center">
+                            <i class="bi bi-robot" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">AI Reviews</h5>
+                            <p class="card-text">Utilize AI to review your text and receive constructive feedback.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card">
+                        <div class="card-body text-center">
+                            <i class="bi bi-pencil-square" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Task Management</h5>
+                            <p class="card-text">Easily create and manage writing tasks to stay organized and productive.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Links Section -->
+    <section id="download" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Download Links</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <a href="https://rheluan.itch.io/writexp" target="_blank">
+                        <img src="images/app_logo/itch-io-logo.png" alt="Download on Itch.io">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="our-team" class="section-padding" style="background-color: #EDEDED;">
+        <div class="container">
+            <h2 class="text-center">Our Team</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card team-card text-center">
+                        <img src="images/person1.png" class="card-img-top" alt="Ray He">
+                        <div class="card-body">
+                            <h5 class="card-title">Ray He</h5>
+                            <p class="card-text">App Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; <span id="year"></span> WriteXP. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+```
